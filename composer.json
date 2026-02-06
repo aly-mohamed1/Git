@@ -1,0 +1,16 @@
+{
+    "name": "aly/assignment_12",
+    "description": "This my first use of composer",
+    "autoload": {
+        "psr-4": {
+            "App\\": "App/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Aly Mohamed"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
