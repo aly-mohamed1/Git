@@ -26,6 +26,9 @@ class Model
     public static function delete(): string
     {
         return "Deleting all records from the table" . static::$table;
+
+
+        
     }
 
     public static function all(): string
