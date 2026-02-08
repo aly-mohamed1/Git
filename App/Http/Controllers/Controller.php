@@ -23,7 +23,7 @@ class Controller
 
     protected static function success($message): string
     {
-        self::$response = 'Successfully ' . $message;
+        self::$response = 'Successfully created' . $message;
         return self::$response;
     }
 
