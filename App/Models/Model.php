@@ -5,12 +5,12 @@ namespace App\Models;
 class Model
 {
     protected static string $table;
-    protected int $id;  
-    private bool $exists = false;  
+    protected int $id;
+    private bool $exists = false;
 
     // 'beforeSave()' this function is made for doing some checks 
     // then using it in save function to make some customized validation before saving
-    protected static function beforeSave():string
+    protected static function beforeSave(): string
     {
         return "Running before save";
     }
@@ -19,16 +19,11 @@ class Model
     {
         self::beforeSave();
         return "Saving all records to the table" . static::$table;
-
-
     }
 
     public static function delete(): string
     {
         return "Deleting all records from the table" . static::$table;
-
-
-        
     }
 
     public static function all(): string
@@ -38,7 +33,6 @@ class Model
 
     private static function touch(): string
     {
-        return "Updating timestamp";
+        return "Updating timestamp by using 'touch()'";
     }
-
-} 
+}
